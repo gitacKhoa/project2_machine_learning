@@ -1,0 +1,2 @@
+ACCURACY: 93.2292%
+ACCURACY (decimal): 0.932292

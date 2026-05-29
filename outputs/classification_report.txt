@@ -1,0 +1,20 @@
+==================================================
+CLASSIFICATION REPORT
+Environmental / Human Sound Classifier
+==================================================
+
+                  precision    recall  f1-score   support
+
+       breathing       0.91      1.00      0.96        32
+        coughing       0.97      0.97      0.97        32
+drinking_sipping       0.82      0.84      0.83        32
+        laughing       0.93      0.84      0.89        32
+        sneezing       1.00      0.97      0.98        32
+         snoring       0.97      0.97      0.97        32
+
+        accuracy                           0.93       192
+       macro avg       0.93      0.93      0.93       192
+    weighted avg       0.93      0.93      0.93       192
+
+
+ACCURACY: 93.2292%
